@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     autonumber
     actor User as 사용자
@@ -36,3 +37,4 @@ sequenceDiagram
     
     Ctrl-->>User: 201 Created
     deactivate Ctrl
+```
